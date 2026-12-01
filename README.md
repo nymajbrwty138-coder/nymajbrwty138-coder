@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Nima 👋
 
-<!--
-**nymajbrwty138-coder/nymajbrwty138-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Builder | AI Systems | Agent Engineering**
 
-Here are some ideas to get you started:
+I design and ship tools that make AI agents more useful, reliable, and production-ready.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+- MCP (Model Context Protocol) tools & skills
+- Reusable agent components and toolkits
+- High-signal prompt engineering for reasoning & coding
+- Clean developer experience for LLM applications
+
+### Featured Projects
+- **[mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge)** → Turn any documentation or API into production-ready MCP skills
+- **[ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit)** → Practical tools & utilities for building agents
+- **[neural-prompt-lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)** → Curated prompts and patterns for advanced LLM workflows
+
+### Currently focused on
+Making agents that actually work in the real world — not just demos.
+
+---
+
+⭐ If you find any of my projects useful, a star is always appreciated.
