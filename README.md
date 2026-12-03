@@ -1,30 +1,87 @@
-# Hi, I'm Nima 👋
+<div align="center">
 
-**Builder · AI Systems · Agent Engineering · Creative Tools**
+# Nima
 
-I build practical tools for AI agents, MCP skills, and browser-based experiences.
+### Builder · AI Systems · Agent Tools · Creative Interfaces
+
+I design and build practical tools for AI agents, MCP skills, and high-quality browser experiences.
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-nymajbrwty138--coder-181717?style=for-the-badge&logo=github)](https://github.com/nymajbrwty138-coder)
+[![Projects](https://img.shields.io/badge/Public_Projects-8-7c5cff?style=for-the-badge)](https://github.com/nymajbrwty138-coder?tab=repositories)
+
+</div>
 
 ---
 
 ### Featured Projects
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| **[aurora-music](https://github.com/nymajbrwty138-coder/aurora-music)** | Full-featured single-file music player with upload pipeline, visualizer & motion system | Ready |
-| **[awesome-mcp-skills](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)** | Curated, ready-to-use MCP skills for AI agents | Active |
-| **[html-game-guide](https://github.com/nymajbrwty138-coder/html-game-guide)** | Persian guide + working example for making games with HTML/CSS/JS | Ready |
-| **[ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit)** | Reusable tools & patterns for building AI agents | In progress |
-| **[neural-prompt-lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)** | High-quality prompts and reasoning patterns | In progress |
-| **[mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge)** | Turn documentation into production MCP skills | In progress |
-| **[skillsmith](https://github.com/nymajbrwty138-coder/skillsmith)** | Compile tool docs into verified agent skills | Early |
+<table>
+<tr>
+<td width="50%">
+
+**[Aurora Music](https://github.com/nymajbrwty138-coder/aurora-music)**  
+Full-featured single-file music player with upload pipeline, visualizer, motion system, themes and accessibility.  
+`v3.3.5` · HTML · Offline-first
+
+</td>
+<td width="50%">
+
+**[Awesome MCP Skills](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)**  
+Curated collection of ready-to-use MCP skills for AI agents. Includes a working Simple Memory skill.  
+Python · MCP · Production-oriented
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**[HTML Game Guide](https://github.com/nymajbrwty138-coder/html-game-guide)**  
+Persian step-by-step guide + working example for building browser games with HTML, CSS & JavaScript.
+
+</td>
+<td width="50%">
+
+**[Neural Prompt Lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)**  
+High-quality, battle-tested prompts and patterns for reasoning, coding, agents and system instructions.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### Other Projects
+
+| Project | Description |
+|---------|-------------|
+| [ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit) | Practical tools and patterns for building reliable AI agents |
+| [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge) | Turn documentation into production-ready MCP skills |
+| [skillsmith](https://github.com/nymajbrwty138-coder/skillsmith) | Compile tool docs into verified agent skills |
 
 ---
 
-### Currently focused on
-- Making AI agents more useful in the real world
-- Clean MCP skills that actually work
-- High-quality browser tools and experiences
+### Currently Focused On
+
+- Making AI agents more useful in real-world workflows
+- Clean and reliable MCP skills
+- High-quality single-file web applications
+- Better developer experience for agent tooling
 
 ---
 
-⭐ If any of these projects help you, a star is appreciated.
+### Quick Links
+
+- [Aurora Music (latest)](https://github.com/nymajbrwty138-coder/aurora-music)
+- [MCP Skills Collection](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)
+- [All Repositories](https://github.com/nymajbrwty138-coder?tab=repositories)
+
+---
+
+<div align="center">
+
+**Thanks for visiting.**  
+If any of these projects help you, a star is greatly appreciated.
+
+</div>
