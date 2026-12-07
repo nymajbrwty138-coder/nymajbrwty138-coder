@@ -2,14 +2,13 @@
 
 # Nima
 
-### Builder · AI Systems · Agent Tools · Creative Interfaces
+### Builder · AI Systems · Agent Tools · Creative Interfaces · Privacy
 
-I design and build practical tools for AI agents, MCP skills, and high-quality browser experiences.
+I design and build practical tools for AI agents, MCP skills, high-quality browser experiences, and privacy-first software.
 
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-nymajbrwty138--coder-181717?style=for-the-badge&logo=github)](https://github.com/nymajbrwty138-coder)
-[![Projects](https://img.shields.io/badge/Public_Projects-8-7c5cff?style=for-the-badge)](https://github.com/nymajbrwty138-coder?tab=repositories)
 
 </div>
 
@@ -23,7 +22,7 @@ I design and build practical tools for AI agents, MCP skills, and high-quality b
 
 **[Aurora Music](https://github.com/nymajbrwty138-coder/aurora-music)**  
 Full-featured single-file music player with upload pipeline, visualizer, motion system, themes and accessibility.  
-`v3.3.5` · HTML · Offline-first
+`v3.3.5` · HTML · Offline-first · Privacy-first
 
 </td>
 <td width="50%">
@@ -37,14 +36,14 @@ Python · MCP · Production-oriented
 <tr>
 <td width="50%">
 
-**[HTML Game Guide](https://github.com/nymajbrwty138-coder/html-game-guide)**  
-Persian step-by-step guide + working examples (movement + coin collector) for building browser games with HTML, CSS & JavaScript.
+**[Neural Prompt Lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)**  
+High-quality, battle-tested prompts and patterns for reasoning, coding, agents and system instructions.
 
 </td>
 <td width="50%">
 
-**[Neural Prompt Lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)**  
-High-quality, battle-tested prompts and patterns for reasoning, coding, agents and system instructions. Expanded collection.
+**[Privacy-First Checklist](https://github.com/nymajbrwty138-coder/privacy-first-checklist)**  
+Practical, actionable checklist for secrets management, data minimization, secure defaults, and repository hygiene.
 
 </td>
 </tr>
@@ -56,7 +55,8 @@ High-quality, battle-tested prompts and patterns for reasoning, coding, agents a
 
 | Project | Description |
 |---------|-------------|
-| [ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit) | Practical tools, patterns and prompts for building reliable AI agents |
+| [HTML Game Guide](https://github.com/nymajbrwty138-coder/html-game-guide) | Step-by-step English guide + working examples for browser games |
+| [ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit) | Practical tools, patterns and prompts for reliable AI agents |
 | [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge) | Turn documentation into production-ready MCP skills |
 | [skillsmith](https://github.com/nymajbrwty138-coder/skillsmith) | Compile tool docs into verified agent skills |
 
@@ -67,15 +67,16 @@ High-quality, battle-tested prompts and patterns for reasoning, coding, agents a
 - Making AI agents more useful in real-world workflows
 - Clean and reliable MCP skills
 - High-quality single-file web applications
-- Better developer experience for agent tooling
+- Privacy-first defaults and developer checklists
 
 ---
 
 ### Quick Links
 
-- [Aurora Music (latest)](https://github.com/nymajbrwty138-coder/aurora-music)
+- [Aurora Music](https://github.com/nymajbrwty138-coder/aurora-music)
 - [MCP Skills Collection](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)
 - [Neural Prompt Lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)
+- [Privacy-First Checklist](https://github.com/nymajbrwty138-coder/privacy-first-checklist)
 - [All Repositories](https://github.com/nymajbrwty138-coder?tab=repositories)
 
 ---
