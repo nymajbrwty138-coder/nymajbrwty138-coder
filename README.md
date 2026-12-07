@@ -29,7 +29,7 @@ Full-featured single-file music player with upload pipeline, visualizer, motion 
 <td width="50%">
 
 **[Awesome MCP Skills](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)**  
-Curated collection of ready-to-use MCP skills for AI agents. Includes a working Simple Memory skill.  
+Curated collection of ready-to-use MCP skills for AI agents. Includes a working Simple Memory skill + templates.  
 Python · MCP · Production-oriented
 
 </td>
@@ -38,13 +38,13 @@ Python · MCP · Production-oriented
 <td width="50%">
 
 **[HTML Game Guide](https://github.com/nymajbrwty138-coder/html-game-guide)**  
-Persian step-by-step guide + working example for building browser games with HTML, CSS & JavaScript.
+Persian step-by-step guide + working examples (movement + coin collector) for building browser games with HTML, CSS & JavaScript.
 
 </td>
 <td width="50%">
 
 **[Neural Prompt Lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)**  
-High-quality, battle-tested prompts and patterns for reasoning, coding, agents and system instructions.
+High-quality, battle-tested prompts and patterns for reasoning, coding, agents and system instructions. Expanded collection.
 
 </td>
 </tr>
@@ -56,7 +56,7 @@ High-quality, battle-tested prompts and patterns for reasoning, coding, agents a
 
 | Project | Description |
 |---------|-------------|
-| [ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit) | Practical tools and patterns for building reliable AI agents |
+| [ai-agent-toolkit](https://github.com/nymajbrwty138-coder/ai-agent-toolkit) | Practical tools, patterns and prompts for building reliable AI agents |
 | [mcp-skill-forge](https://github.com/nymajbrwty138-coder/mcp-skill-forge) | Turn documentation into production-ready MCP skills |
 | [skillsmith](https://github.com/nymajbrwty138-coder/skillsmith) | Compile tool docs into verified agent skills |
 
@@ -75,6 +75,7 @@ High-quality, battle-tested prompts and patterns for reasoning, coding, agents a
 
 - [Aurora Music (latest)](https://github.com/nymajbrwty138-coder/aurora-music)
 - [MCP Skills Collection](https://github.com/nymajbrwty138-coder/awesome-mcp-skills)
+- [Neural Prompt Lab](https://github.com/nymajbrwty138-coder/neural-prompt-lab)
 - [All Repositories](https://github.com/nymajbrwty138-coder?tab=repositories)
 
 ---
